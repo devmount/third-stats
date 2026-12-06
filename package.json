@@ -19,7 +19,7 @@
 		"chartjs-chart-matrix": "^3.1.0",
 		"date-fns": "^4.4.0",
 		"vue": "^3.5.45",
-		"vue-i18n": "^11.4.20"
+		"vue-i18n": "^11.4.22"
 	},
 	"devDependencies": {
 		"@thunderbirdops/webext-linter": "github:thunderbird/webext-linter#84f77fdcf92a0abcf768fd8222967a421956d42e",
