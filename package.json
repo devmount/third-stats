@@ -14,20 +14,20 @@
 	},
 	"packageManager": "pnpm@11.28.9",
 	"dependencies": {
-		"chart.js": "^4.6.1",
+		"chart.js": "^4.6.3",
 		"chartjs-adapter-date-fns": "^3.0.0",
 		"chartjs-chart-matrix": "^3.1.0",
 		"date-fns": "^4.4.0",
-		"vue": "^3.5.45",
+		"vue": "^3.5.47",
 		"vue-i18n": "^11.4.26"
 	},
 	"devDependencies": {
-		"@vitejs/plugin-vue": "^6.0.11",
-		"@vitest/coverage-v8": "^5.1.0",
-		"oxlint": "^1.94.0",
-		"prettier": "^3.10.1",
-		"vite": "^8.3.8",
-		"vitest": "^5.1.0"
+		"@vitejs/plugin-vue": "^6.1.1",
+		"@vitest/coverage-v8": "^5.1.2",
+		"oxlint": "^1.96.0",
+		"prettier": "^3.10.2",
+		"vite": "^8.4.1",
+		"vitest": "^5.1.2"
 	},
 	"browserslist": [
 		"Firefox ESR"
