@@ -5,12 +5,9 @@ node_modules
 dist
 coverage
 
-# webext-linter source copy and caches
-sca-source
-.schema-cache
-.lib-mozilla-hash-db-cache
-.lib-cdn-lookup-cache
-.experiments-cache
+# webext-linter review folders and caches
+sca-review-*
+WEBEXT-LINTER-CACHE
 
 # scripts and config
 deploy.sh
