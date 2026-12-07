@@ -10,25 +10,24 @@
 		"test": "vitest run",
 		"test:watch": "vitest",
 		"test:coverage": "vitest run --coverage",
-		"lint:webext": "rm -rf sca-source && rsync -a --exclude=/sca-source --exclude=/dist --exclude=/node_modules --exclude=/.git --exclude=/.claude --exclude='*.sh' --exclude='*.xpi' --exclude='*.zip' --exclude=/coverage --exclude=/test --exclude=/.schema-cache --exclude=/.lib-mozilla-hash-db-cache --exclude=/.lib-cdn-lookup-cache --exclude=/.experiments-cache ./ sca-source/ && webext-linter dist --sca-root sca-source --checks-skip obfuscated-code"
+		"lint:webext": "rm -rf sca-review-* && S=$(mktemp -d) && rsync -a --exclude=/dist --exclude=/node_modules --exclude=/.git --exclude=/.claude --exclude='*.sh' --exclude='*.xpi' --exclude='*.zip' --exclude=/coverage --exclude=/test --exclude=/WEBEXT-LINTER-CACHE --exclude='/sca-review-*' ./ \"$S/\" && pnpm dlx @thunderbirdops/webext-linter@2.8.4 dist --sca-extracted \"$S\"; c=$?; rm -rf \"$S\"; exit $c"
 	},
 	"packageManager": "pnpm@11.28.9",
 	"dependencies": {
-		"chart.js": "^4.6.1",
+		"chart.js": "^4.6.3",
 		"chartjs-adapter-date-fns": "^3.0.0",
 		"chartjs-chart-matrix": "^3.1.0",
 		"date-fns": "^4.4.0",
-		"vue": "^3.5.45",
-		"vue-i18n": "^11.4.22"
+		"vue": "^3.5.47",
+		"vue-i18n": "^11.4.26"
 	},
 	"devDependencies": {
-		"@thunderbirdops/webext-linter": "github:thunderbird/webext-linter#84f77fdcf92a0abcf768fd8222967a421956d42e",
-		"@vitejs/plugin-vue": "^6.0.11",
-		"@vitest/coverage-v8": "^5.1.0",
-		"oxlint": "^1.94.0",
-		"prettier": "^3.10.1",
-		"vite": "^8.3.8",
-		"vitest": "^5.1.0"
+		"@vitejs/plugin-vue": "^6.1.1",
+		"@vitest/coverage-v8": "^5.1.2",
+		"oxlint": "^1.96.0",
+		"prettier": "^3.10.2",
+		"vite": "^8.4.1",
+		"vitest": "^5.1.2"
 	},
 	"browserslist": [
 		"Firefox ESR"
